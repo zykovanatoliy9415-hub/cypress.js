@@ -23,7 +23,7 @@
 ![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/hooks.png)
 
 3. Переменные данные для авторизации вынесены в отдельный файл
-![image]
+![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/user_data.png)
 
 4. Каждая страница описана в формате объекта с локаторами
 ![image]
