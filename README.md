@@ -17,7 +17,7 @@
 ## Детали реализации
 
 1. baseUrl вынесен в переменные конфига
-![image]
+![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/baseUrl.png)
 
 2. Применение хуков beforeEach и afterEach
 ![image]
