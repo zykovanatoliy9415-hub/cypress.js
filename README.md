@@ -26,7 +26,7 @@
 ![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/user_data.png)
 
 4. Каждая страница описана в формате объекта с локаторами
-![image]
+![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/locators.png)
 
 ## Локальный запуск тестов (из терминала)
 1. Скачать проект
