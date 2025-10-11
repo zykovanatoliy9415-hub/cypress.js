@@ -36,7 +36,7 @@
 npx cypress run --spec cypress/e2e/lesson_locators.cy.js --browser chrome
 ```
 Ожидаемый результат: получим отчет о прохождении тестов.
-![image]
+![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/Cypress_cli.png)
 
 
 ## Локальный запуск через Cypress UI
@@ -49,7 +49,7 @@ npx cypress run --spec cypress/e2e/lesson_locators.cy.js --browser chrome
 7. Выбрать спеку lesson_locators
 
 Ожидаемый результат: получим отчет о прохождении тестов.
-![image]
+![image](https://raw.githubusercontent.com/zykovanatoliy9415-hub/cypress.js/refs/heads/main/static/Cypress_UI.png)
 
 
 ## Автор
